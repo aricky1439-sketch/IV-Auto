@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: IV-Auto
+  structure:
+    - type: space
+      key: space-iv-auto
+      title: IV-Auto
+      path: iv-auto
+      default: true
+      content:
+        directory: ./
